@@ -35,7 +35,7 @@ sudo apt-get install gitolite3
 ln -s ~/utils/create_repo.sh create_repo.sh
 ```
 
-修改 Windows 的 `host` 文件（在 `C:\Windows\System32\drivers\etc` 目录），增加如下行（需要将 `127.0.0.1` 修改成真实IP）后
+修改 Windows 的 `hosts` 文件（在 `C:\Windows\System32\drivers\etc` 目录），增加如下行（需要将 `127.0.0.1` 修改成真实IP）后
 
 ```
 127.0.0.1   fht.cloudhost
